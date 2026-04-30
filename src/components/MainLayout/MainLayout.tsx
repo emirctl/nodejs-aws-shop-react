@@ -38,7 +38,6 @@ const MainLayout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
                     component="p"
                 >
                     Thank you for the purchase!
-                    Making changes on the app!
                 </Typography>
                 <Copyright />
             </Box>
